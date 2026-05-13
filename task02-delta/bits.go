@@ -1,4 +1,4 @@
-package gorilla
+package delta
 
 // BitWriter appends bits to a growing []byte, MSB first within each byte.
 type BitWriter struct {
