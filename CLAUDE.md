@@ -31,3 +31,9 @@ taskNN-<slug>/
 This is a guided curriculum project. `README.md` is the source of truth: it tracks which tasks are done (✅), in progress (🔄), or pending (⏳), and holds cross-session notes. Do not re-plan or regenerate the curriculum — edit `README.md` directly if the plan needs to change.
 
 Function bodies in scaffold files are intentionally left as `panic("TODO: ...")`. Do not implement them on the user's behalf unless asked.
+
+## Model hints
+
+- Concept explanations, design discussions, task introductions: opus
+- Implementation guidance, code review, debugging: sonnet
+- Test runs, quick lookups, syntax questions: haiku
