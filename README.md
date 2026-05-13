@@ -4,8 +4,8 @@ A Prometheus-architecture time-series database built from scratch. Covers compre
 
 ## Plan
 
-1. 🔄 task01-chunk — Raw chunk with Appender/Iterator; understand the 120-sample limit and monotone timestamp invariant
-2. ⏳ task02-gorilla — Gorilla encoding: XOR floats + delta-of-delta timestamps; the compression at the heart of every TSDB
+1. ✅ task01-chunk — Raw chunk with Appender/Iterator; understand the 120-sample limit and monotone timestamp invariant
+2. 🔄 task02-gorilla — Gorilla encoding: XOR floats + delta-of-delta timestamps; the compression at the heart of every TSDB
 3. ⏳ task03-head — MemSeries + Head block: route samples to the right series, manage the mutable in-memory write buffer
 4. ⏳ task04-wal — Write-ahead log: survive crashes, replay on startup
 5. ⏳ task05-labels — Label sets, matchers, and posting lists: the inverted index for series selection
@@ -14,3 +14,5 @@ A Prometheus-architecture time-series database built from scratch. Covers compre
 8. ⏳ task08-compaction — Merge 2+ blocks: deduplicate samples, rewrite, delete old
 
 ## Notes
+
+- task01: limit check must precede out-of-order check; `pos: -1` cursor avoids a `total` field entirely
